@@ -5,7 +5,7 @@ import pandas as pd
 init_time = 0 #secs
 sampling_rate = 0.1 # secs (tiempo de muestreo analógico, el tiempo del OB30 en el PLC)
 
-filename = "lecturas_30_10.csv"
+filename = "output20261104-192511.csv"
 
 df = pd.read_csv(filename)
 

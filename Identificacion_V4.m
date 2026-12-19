@@ -1,6 +1,6 @@
 close all;
 
-filename = 'Mediciones_limpias.csv'; 
+filename = 'Mediciones_recortadas.csv'; 
 
 % readtable lee el CSV incluyendo los nombres de las columnas
 datos_csv = readtable(filename);
@@ -139,7 +139,7 @@ fprintf('Sobreimpulso (Overshoot): %.2f %%\n', info_step.Overshoot);
 close all;
 inc_dB = 2;
 Kp = db2mag(inc_dB);
-Ki = 2;%1;
+Ki = 7;%1;
 Kd = 0.0005;%0.1;
 
 C = pid(Kp, Ki, Kd);
